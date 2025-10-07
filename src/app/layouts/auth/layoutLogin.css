@@ -1,0 +1,21 @@
+header{
+    display: flex;
+    margin: auto;
+    width: 400px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img{
+    width: 50px;
+}
+
+.close:hover{
+    cursor:pointer;
+    border-radius: 100%;
+    border: 2px gray solid;
+}
+
+.close{
+    padding: 10px;
+}

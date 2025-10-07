@@ -1,0 +1,13 @@
+<div class="container">
+    <div class="innner_container">
+        <p>INICIAR SESION</p>
+        <form (submit)="login()">
+            <label>USUARIO</label>
+            <!-- DOUBLE BINDING -->
+            <input type="text" placeholder="Username" [(ngModel)]="credenciales.nombreUsuario" name="username">
+            <label>CONTRASEÑA</label>
+            <input type="password" placeholder="adfadafafa" [(ngModel)]="credenciales.pass" name="pass">
+            <input type="submit" value="INICIAR SESION">
+        </form>
+    </div>
+</div>
